@@ -1,0 +1,113 @@
+# If Statements
+cars = ["audi", "bmw", "subaru", "toyota"]
+for car in cars:
+    if car == 'bmw':
+        print(car.upper())
+    else:
+        print(car.title())
+
+# Conditional Tests - Expressions that evaluate to True or False
+my_car = "bmw"
+print(my_car == 'bmw') # True
+my_car = "audi"
+print(my_car == 'bmw') # False
+
+# Equality is case sensitive a == b
+animal = "Turtle"
+print(animal == 'turtle') # False
+print(animal.lower() == 'turtle') # True
+
+# Checking For Inequality a != b
+topping = "mushrooms"
+if topping != 'anchovies': # Returns True if topping is not equal to anchovies False otherwise
+    print("Hold the anchovies")
+
+# Numerical Comparisons
+age = 18
+print(age == 18) # True
+
+answer = 17
+if answer != 42: # 17 != 42 returns True so print statement executes
+    print("That is not the correct answer")
+
+# Other Mathematical Comparisons < <= > >=
+age = 20
+print(age < 21) # True
+print(age <= 21) #True
+print(age > 21) # False
+print(age >= 21) # False
+
+# Checking Multiple Conditions - expr_1 and expr_2 expr_1 or expr_2 
+age_0 = 22
+age_1 = 18
+# expr_1 and expr_2 returns True if both expressions return True, False otherwise
+print(age_0 >= 21 and age_1 >=21) 
+# expr_1 or expr_2 returns True if at least 1 or both expression returns True, False otherwise
+print(age_0 >= 21 or age_1 >=21) 
+
+# Checking Whether a Value is in a List - element in list
+requested_toppings = ["mushrooms", "onions", "pineapple"]
+print("mushrooms" in requested_toppings) # True
+print("pepperoni" in requested_toppings) # False
+
+# Checking Whether a Value is not in a List - element not in list
+banned_users = ["Andrew", "Carolina", "David"]
+user = "Marie"
+if user not in banned_users:
+    print(f"{user} is allowed into the server")
+
+# Boolean Expressions - var = True var = False
+game_running = True
+can_edit = False
+
+# Exercise 5-1
+cars = ["bmw", "audi", "toyota", "honda"]
+print("Is cars[0] == bmw? I predict True.")
+print(cars[0] == 'bmw')
+print("Is cars[1] = subaru? I predict False")
+print(cars[1] == 'subaru')
+
+# Exercise 5-2
+favorite_fruit = "Pears"
+print(favorite_fruit == "pears") # False
+print(favorite_fruit.lower() == "pears") # True
+print(favorite_fruit.upper() == "PEARS") # True
+print(favorite_fruit.title() == "PEARS") # False
+
+favorite_num = 5
+print(favorite_num < 6) # True
+print(favorite_num > 6) # False
+print(favorite_num <= 6) # True
+print(favorite_num >= 6) # True
+print(favorite_num > 4 and favorite_num < 6) # True
+print(favorite_num > 4 or favorite_num > 6) # True
+
+animals = ["frog", "bat", "dog"]
+print("frog" in animals) # True
+print("frog" not in animals) # False
+print("dog" not in animals) # False
+print("cat" not in animals) # True
+
+# if else statmeents
+
+my_age = 17
+if my_age >= 18:
+    print("You are old enough to vote")
+    print("Have you registered to vote yet?")
+else:
+    print("You are too young to vote.")
+    print("Comeback when you've turned 18.")
+
+# if elif else statements
+my_age = 56
+price = 0
+if my_age < 4: 
+    price = 0
+elif my_age < 18:
+    price = 15
+elif my_age < 65:
+    price = 30
+else:
+    price = 35
+
+print(f"Your admission cost is ${price}")
