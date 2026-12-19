@@ -167,5 +167,40 @@ for requested_topping in requested_toppings:
         print(f"Adding {requested_topping}")
     else:
         print(f"Sorry, we don't have {requested_topping}")
-        
+
 print("\nFinished making your pizza!")
+
+# Exercise 5-8, 5-8, 5-10
+
+usernames = ["john", "mary", "tom", "alex", "admin"]
+
+if usernames:
+    for username in usernames:
+        if username.lower() == "admin":
+            print(f"Hello {username} would you like to see a status report?")
+        else:
+            print(f"Hello {username}, thank you for logging in!")
+else:
+    print("We need to find some users!")
+
+current_users = ["tom", "jim", "tim"]
+new_users = ["tom", "eric", "jones"]
+lower_current_users = [current_user.lower() for current_user in current_users]
+
+if new_users:
+    for new_user in new_users:
+        if new_user.lower() in lower_current_users:
+            print(f"You will need to enter a new user name {new_user}")
+        else:
+            print(f"Welcome {new_user}")
+
+num_list = list(range(1,10))
+for num in num_list:
+    if num == 1:
+        print("1st")
+    elif num == 2:
+        print("2nd")
+    elif num == 3:
+        print("3rd")
+    else:
+        print(f"{num}th")
